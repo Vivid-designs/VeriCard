@@ -1,0 +1,28 @@
+# Build outputs
+bin/
+obj/
+
+# Certificate files - NEVER commit these!
+certs/*.pfx
+certs/*.pem
+certs/*.key
+certs/*.crt
+certs/*.cer
+*.pfx
+*.pem
+*.key
+
+# Environment files with secrets
+# .env is tracked but should not contain production secrets
+# Use .env.local for local overrides (gitignored)
+.env.local
+.env.production
+
+# User-specific files
+*.user
+*.suo
+.vs/
+
+# Logs
+logs/
+*.log

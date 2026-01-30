@@ -47,7 +47,7 @@ export default function Navbar() {
           href="/" 
           className="flex-shrink-0 text-xl font-bold text-gray-800 hover:scale-105 transition-transform duration-200"
         >
-          <image/>Veri<span className='text-blue-500 hover:text-blue-600 transition-colors'>Card</span>
+          Veri<span className='text-blue-500 hover:text-blue-600 transition-colors'>Card</span>
         </Link>
 
         {/* Desktop Navigation */}
