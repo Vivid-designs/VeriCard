@@ -1,0 +1,6 @@
+@reverse_proxy_HostAddress = http://localhost:5183
+
+GET {{reverse_proxy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,3 @@
+# This folder contains SSL certificates for the reverse proxy.
+# Certificate files (*.pfx, *.pem, *.key, *.crt) are ignored by git.
+# Run setup-dev-certs.ps1 to generate development certificates.
