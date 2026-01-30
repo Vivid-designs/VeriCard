@@ -2,8 +2,6 @@
 
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
-import { Globe, Menu, X, ChevronDown } from 'lucide-react';
-import Image from 'next/image';
 
 export default function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -119,7 +117,7 @@ export default function Navbar() {
           {/* Enhanced CTA Button */}
           <div className="hidden md:block">
             <Link
-              href="/pages/verifypage"
+              href="/#verify"
               className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-blue-500 to-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-md hover:from-blue-600 hover:to-blue-700 hover:shadow-lg transform hover:-translate-y-0.5 transition-all duration-200 group"
             >
               Get Started
@@ -207,7 +205,7 @@ export default function Navbar() {
           {/* Mobile CTA */}
           <div className="px-6 pt-4">
             <Link
-              href="/get-started"
+              href="/#verify"
               className="block w-full text-center px-6 py-3 text-sm font-semibold text-white bg-gradient-to-r from-blue-500 to-blue-600 rounded-xl shadow-md hover:from-blue-600 hover:to-blue-700 hover:shadow-lg transform hover:scale-105 transition-all duration-200"
               onClick={() => setIsMobileMenuOpen(false)}
             >
